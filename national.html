@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canada's critical minerals instruments — national layer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: lanes are who decides, columns are chain stages; every instrument keeps a fixed place, filters only dim. Same tokens as the Manitoba decision-flow page. */
+  --ink:#101d26;--ink-soft:#40525e;--ink-faint:#7c8b95;
+  --paper:#eceff0;--panel:#ffffff;--rule:#cdd5d8;--rail:#dde4e6;
+  --trace:#b4441f;--check:#9a7614;--shadow:rgba(16,29,38,.17);
+  --l-nrcan:#2c6a5c;--l-fin:#1c4d79;--l-ised:#5c3b5f;--l-cab:#8a4b1f;--l-sec:#6b6250;--l-prov:#3d6a2a;--l-firm:#40525e;--l-out:#8a2f3c;
+  --display:"IBM Plex Serif",Georgia,serif;--body:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+  box-sizing:border-box;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --ink:#e3e9ec;--ink-soft:#a7b6bf;--ink-faint:#6d7f8a;
+  --paper:#0d171e;--panel:#141f28;--rule:#2a3a45;--rail:#1e2d37;
+  --trace:#e8794f;--check:#d9ac3b;--shadow:rgba(0,0,0,.6);
+  --l-nrcan:#6fbfa9;--l-fin:#74add9;--l-ised:#b48bb7;--l-cab:#dc9a63;--l-sec:#b9ad93;--l-prov:#8fc277;--l-firm:#a7b6bf;--l-out:#e08490;}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#e3e9ec;--ink-soft:#a7b6bf;--ink-faint:#6d7f8a;
+  --paper:#0d171e;--panel:#141f28;--rule:#2a3a45;--rail:#1e2d37;
+  --trace:#e8794f;--check:#d9ac3b;--shadow:rgba(0,0,0,.6);
+  --l-nrcan:#6fbfa9;--l-fin:#74add9;--l-ised:#b48bb7;--l-cab:#dc9a63;--l-sec:#b9ad93;--l-prov:#8fc277;--l-firm:#a7b6bf;--l-out:#e08490;}
+*,*::before,*::after{box-sizing:inherit}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px 70px}
+header{padding:32px 0 10px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(23px,3.6vw,33px);line-height:1.15;letter-spacing:-.015em;margin:0 0 10px;text-wrap:balance;max-width:26ch}
+.standfirst{max-width:72ch;color:var(--ink-soft);margin:0 0 6px;font-size:14.5px}
+.counts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--ink-soft);margin:12px 0 0;font-variant-numeric:tabular-nums}
+.counts b{color:var(--ink);font-weight:600}
+.toolbar{margin:16px 0 0;padding:11px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.tb-row{display:flex;flex-wrap:wrap;gap:7px 14px;align-items:center}
+.tb-row+.tb-row{margin-top:9px;padding-top:9px;border-top:1px dotted var(--rule)}
+.tb-lab{font-size:11.5px;font-weight:600;color:var(--ink-soft);flex:0 0 118px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+button.chip{font:inherit;font-size:12px;cursor:pointer;border:1px solid var(--rule);background:var(--panel);color:var(--ink-soft);padding:3px 10px;border-radius:11px}
+button.chip:hover{border-color:var(--ink-faint);color:var(--ink)}
+button.chip[aria-pressed="true"]{background:var(--trace);border-color:var(--trace);color:#fff}
+button.chip.mode[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.hint{font-size:12.5px;color:var(--ink-soft);margin:10px 0 0;max-width:86ch;min-height:2.6em}
+.scroller{position:relative;overflow-x:auto;padding:12px 0 10px;margin-top:4px}
+.canvas{position:relative;min-width:1040px}
+svg.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:1}
+.grid{display:grid;position:relative;z-index:2}
+.colh{padding:0 6px 8px;font-size:11px;font-weight:600;color:var(--ink-soft);text-align:center;line-height:1.25;border-left:1px dashed var(--rail)}
+.colh small{display:block;font-weight:400;color:var(--ink-faint);font-size:10.5px}
+.lane{padding:12px 10px 10px 0;font-size:11.5px;font-weight:600;line-height:1.3;border-top:1px solid var(--rule);display:flex;gap:7px;align-items:flex-start;color:var(--ink)}
+.lane i{width:9px;height:9px;border-radius:50%;background:var(--lc);flex:0 0 auto;margin-top:4px}
+.lane small{display:block;font-weight:400;color:var(--ink-faint);font-size:10.5px}
+.cell{border-top:1px solid var(--rule);border-left:1px dashed var(--rail);padding:10px 4px 8px;display:flex;flex-wrap:wrap;gap:8px 2px;align-content:flex-start;justify-content:center;min-height:86px}
+button.node{font:inherit;background:none;border:0;padding:0;cursor:pointer;width:86px;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--ink);transition:opacity .15s}
+.disc{width:38px;height:38px;border-radius:50%;background:var(--panel);border:2px solid var(--lc);display:grid;place-items:center;color:var(--lc)}
+.disc svg{width:21px;height:21px}
+.node.st-p .disc{border-style:dashed}
+.node.st-u .disc{border-style:dotted;border-color:var(--ink-faint);color:var(--ink-faint)}
+.node .lab{font-size:10.5px;line-height:1.2;text-align:center;color:var(--ink-soft);overflow-wrap:anywhere}
+.node:hover .disc{box-shadow:0 2px 8px var(--shadow)}
+.node.sel .disc{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+.node.sel .lab{color:var(--ink);font-weight:600}
+body.tracing .node:not(.hit){opacity:.2}
+body.tracing .node.hit .disc{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--trace)}
+@media (prefers-reduced-motion:reduce){button.node{transition:none}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:11.5px;color:var(--ink-soft);margin:6px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend svg{width:15px;height:15px;color:var(--ink-soft)}
+.legend i.ring{width:13px;height:13px;border-radius:50%;border:2px solid var(--ink-soft);display:inline-block}
+.detail{margin-top:22px;background:var(--panel);border:1px solid var(--rule);border-left:5px solid var(--lc,var(--ink));border-radius:6px;padding:18px 20px 16px}
+.detail h2{font-family:var(--display);font-size:21px;font-weight:600;margin:0 0 2px;line-height:1.2}
+.detail .dsub{margin:0 0 10px;color:var(--ink-soft);font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.tag{font-size:11.5px;border:1px solid var(--rule);border-radius:10px;padding:1px 9px;color:var(--ink-soft)}
+.tag.v{border-color:var(--l-nrcan);color:var(--l-nrcan)}
+.tag.p{border-style:dashed;border-color:var(--check);color:var(--check)}
+.tag.u{border-style:dotted}
+dl{display:grid;grid-template-columns:170px 1fr;gap:7px 16px;margin:0;font-size:14px}
+dt{color:var(--ink-soft);font-size:12.5px;font-weight:600;padding-top:1px}
+dd{margin:0;max-width:70ch}
+dd a{color:inherit}
+.vals{display:flex;flex-wrap:wrap;gap:5px}
+.val{font-size:12px;border:1px solid var(--rule);border-radius:4px;padding:1px 7px;color:var(--ink-faint)}
+.val.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.note{margin:12px 0 0;padding-top:10px;border-top:1px dotted var(--rule);font-size:13.5px;color:var(--ink-soft);max-width:74ch}
+@media (max-width:640px){dl{grid-template-columns:1fr;gap:2px 0}dt{margin-top:8px}.tb-lab{flex-basis:100%}}
+section.read{margin-top:30px;max-width:74ch}
+section.read h2{font-family:var(--display);font-size:19px;font-weight:600;margin:0 0 6px}
+section.read p,section.read li{font-size:14px;color:var(--ink-soft)}
+section.read ul{padding-left:18px;margin:6px 0}
+footer{margin-top:26px;font-size:12.5px;color:var(--ink-faint);max-width:80ch;border-top:1px solid var(--rule);padding-top:12px}
+.pagelink{font-size:13.5px;margin:0 0 10px}.pagelink a{color:var(--ink-soft,inherit)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="g-frame"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></g>
+<g id="g-intake"><path d="M12 3v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8 9.5 12 13.5 16 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3.5h16V16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g>
+<g id="g-delib"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h7a2.5 2.5 0 0 1 2.5 2.5v3A2.5 2.5 0 0 1 13 13H8l-4 3v-3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 9h.5A2.5 2.5 0 0 1 21 11.5v3a2.5 2.5 0 0 1-2 2.45V20l-3-3h-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></g>
+<g id="g-decide"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="g-gate"><rect x="5" y="10.5" width="14" height="9.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></g>
+<g id="g-switch"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2.6"/><path d="M12 8v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="16" r="1" fill="currentColor"/></g>
+<g id="g-money"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5v9M14.5 9.8c-.6-.8-1.5-1.1-2.5-1.1-1.4 0-2.4.7-2.4 1.8 0 2.6 5 1.2 5 3.9 0 1.2-1.1 1.9-2.6 1.9-1.1 0-2-.4-2.6-1.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></g>
+<g id="g-rule"><path d="M5 6h14M5 12h14M5 18h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g>
+<g id="g-buy"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 8.5l8 4.5 8-4.5M12 13v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></g>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>
+</defs></svg>
+
+<div class="wrap">
+<header>
+  <h1>Canada's critical minerals instruments, and what each is told to weigh</h1>
+  <p class="pagelink"><a href="./">&larr; Map of sites</a> &middot; <a href="process.html">Manitoba approval steps</a></p>
+  <p class="standfirst">For anyone trying to follow Canada's critical minerals policy. After using this page you should be able to say, for any national instrument in Canada's critical minerals policy, who decides it, what kind of decision it is, which chain stage it reaches, and which of the strategy's five stated values its own mandate names.</p>
+  <p class="standfirst">It is the national layer of the Manitoba decision-flow map and works the same way: every instrument keeps a fixed place, and the controls only dim or light them.</p>
+  <div class="counts" id="counts"></div>
+</header>
+
+<div class="toolbar">
+  <div class="tb-row"><span class="tb-lab">Columns</span><div class="chips" id="colmode"></div></div>
+  <div class="tb-row"><span class="tb-lab">Trace a value</span><div class="chips" id="valchips"></div></div>
+  <div class="tb-row"><span class="tb-lab">Trace a chain</span><div class="chips" id="chainchips"></div></div>
+  <div class="tb-row"><span class="tb-lab">Who must commit</span><div class="chips" id="whochips"></div></div>
+</div>
+<p class="hint" id="hint" aria-live="polite"></p>
+
+<div class="scroller"><div class="canvas" id="canvas">
+  <svg class="wires" id="wires" aria-hidden="true"></svg>
+  <div class="grid" id="grid"></div>
+</div></div>
+<div class="legend" id="legend"></div>
+
+<div class="detail" id="detail" tabindex="-1"></div>
+
+<section class="read">
+  <h2>What the map shows at rest</h2>
+  <ul>
+    <li>Almost nothing here has to come before anything else. The permitting map is a sequence; this one is a shelf of separate tools. Only four links are drawn.</li>
+    <li>Money that one department can give to one firm fills the mine and processing columns. The component column is nearly empty.</li>
+    <li>The instruments that need several parties to commit are few, and most have no completed case in lithium, nickel or silica.</li>
+    <li>A mandate that names several values does not show that anyone weighs them against each other. Open an entry and read the method line.</li>
+  </ul>
+</section>
+
+<footer id="foot">
+  <p><b>What is included.</b> Every programme, tax measure and office on the federal page "Programs and funding for critical minerals projects" (modified 7 July 2026); every instrument named in the strategy's February 2026 progress update; and the provincial, private and foreign instruments that touched lithium, nickel or silica in the project's supply chain research. Provincial coverage is therefore partial: only Manitoba, Ontario, Qu&eacute;bec and British Columbia appear, and only where a case led to them.</p>
+  <p><b>Reading the rings.</b> A solid ring means the instrument's own governing page or document was read. A dashed ring means it is known from a secondary or partial source. A dotted grey ring means its mandate is unread, so its values are unknown, not absent. Kinds of work and methods are a classification made for this map, using the Manitoba map's vocabulary, not terms any statute uses. Values are the five objectives of the 2022 Critical Minerals Strategy. Compiled 15 December 2026. Pages were read through a summarising tool, so check any wording against the linked source before quoting it. Working draft: do not cite yet. Corrections and questions: <a href="mailto:eric@elementspod.com">eric@elementspod.com</a>.</p>
+</footer>
+</div>
+
+<script>
+const VALS=[["E","Economy and jobs","supporting economic growth, competitiveness, and job creation"],
+ ["C","Climate and environment","promoting climate action and environmental protection"],
+ ["R","Reconciliation","advancing reconciliation with Indigenous peoples"],
+ ["I","Inclusion","fostering diverse and inclusive workforces and communities"],
+ ["S","Security and allies","enhancing global security and partnerships with allies"]];
+const CHAINS=[["li","Lithium"],["ni","Nickel"],["si","Silica"]];
+const KIND={
+ frame:["g-frame","Framing: fixes what later steps can argue about"],
+ intake:["g-intake","Intake: a window or service that decides nothing"],
+ money:["g-money","Funding: money to a project or firm"],
+ rule:["g-rule","Rule: applies automatically when conditions are met"],
+ sw:["g-switch","Discretionary switch: can speed or select, no fixed test"],
+ gate:["g-gate","Gate: can block what follows"],
+ decide:["g-decide","Decision: binding outcome on one case"],
+ delib:["g-delib","Deliberation: negotiation between parties"],
+ buy:["g-buy","Purchase: the state as buyer or holder of material"]};
+const METHOD={
+ none:"No assessment. It states goals or gives information",
+ check:"Check against written conditions",
+ crit:"Assessment against listed criteria; how they are combined is not stated",
+ invest:"Investment judgment; no published appraisal method",
+ minjudge:"Ministerial or Cabinet judgment on a record",
+ discret:"Discretion; no published method",
+ legal:"Legal test and calculation",
+ bargain:"Negotiation between parties",
+ unknown:"Not read"};
+const STLAB={v:"Mandate read",p:"Known from a secondary or partial source",u:"Mandate not read"};
+const LANES=[["nrcan","Natural Resources Canada","and its programmes"],["fin","Finance and Crown financiers","tax system, Growth Fund, export credit"],
+ ["ised","Industry portfolio","ISED, National Research Council, regional agencies"],["cab","Cabinet and federal regulators","Major Projects Office, impact assessment"],
+ ["sec","Trade, defence, foreign affairs","border agency, National Defence, Global Affairs"],["prov","Provinces","only those a case led to"],
+ ["firm","Firms","no public mandate"],["out","Other states","outside Canada's control"]];
+const STAGES=[["Whole chain","framing and services"],["1 Mine","explore, permit, build, extract"],["2 Process","concentrate to chemical or metal"],["3 Component","cathode, polysilicon, glass"],["4 Assembly","cells, modules"],["5 End use","markets and buyers"]];
+const WHO=[["one","One actor can use it alone"],["many","Several must commit together"],["out","Outside Canada's control"]];
+let N=[],E=[];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const list=v=>String(v??"").split(/[;|]/).map(x=>x.trim()).filter(Boolean);
+const STC={verified:"v",provisional:"p","not-read":"u"};
+const LM=Object.fromEntries(LANES.map(l=>[l[0],l]));
+const $=id=>document.getElementById(id);
+const grid=$("grid"),wires=$("wires"),canvas=$("canvas"),detail=$("detail"),hint=$("hint");
+let colMode="stage",fVal=null,fChain=null,fWho=null,sel="nat-bca";
+const COLMODE={
+ stage:{n:"Chain stage",cols:STAGES,col:n=>n.c,blurb:"Lanes are who decides. Columns are the chain stage an instrument mainly reaches. Click any circle for its full entry."},
+ who:{n:"Who must commit",cols:WHO.map(w=>[w[1],""]),col:n=>WHO.findIndex(w=>w[0]===n.w),blurb:"Same lanes, but columns now show whether one actor can use the instrument alone or several must commit together."}};
+function nodeHTML(n){
+  return `<button type="button" class="node st-${n.st}" id="n-${n.id}" style="--lc:var(--l-${n.l})" aria-label="${n.t}. ${STLAB[n.st]}">
+    <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#${KIND[n.k][0]}"/></svg></span><span class="lab">${n.t}</span></button>`;
+}
+function build(){
+  const cm=COLMODE[colMode],nc=cm.cols.length;
+  grid.style.gridTemplateColumns=`150px repeat(${nc},minmax(${colMode==="stage"?140:260}px,1fr))`;
+  let h=`<div></div>`+cm.cols.map(c=>`<div class="colh">${c[0]}<small>${c[1]}</small></div>`).join("");
+  LANES.forEach(([lid,ln,ls])=>{
+    h+=`<div class="lane" style="--lc:var(--l-${lid})"><i></i><span>${ln}<small>${ls}</small></span></div>`;
+    for(let i=0;i<nc;i++)h+=`<div class="cell">${N.filter(n=>n.l===lid&&cm.col(n)===i).map(nodeHTML).join("")}</div>`;
+  });
+  grid.innerHTML=h;
+  N.forEach(n=>$("n-"+n.id).addEventListener("click",()=>{sel=n.id;fill(n);mark();detail.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"nearest"});}));
+  mark();apply();requestAnimationFrame(draw);
+}
+function mark(){N.forEach(n=>$("n-"+n.id).classList.toggle("sel",n.id===sel));}
+function hit(n){return (!fVal||n.v.includes(fVal))&&(!fChain||n.ch.includes(fChain))&&(!fWho||n.w===fWho);}
+function apply(){
+  const on=!!(fVal||fChain||fWho);document.body.classList.toggle("tracing",on);
+  const hs=N.filter(hit);N.forEach(n=>$("n-"+n.id).classList.toggle("hit",on&&hit(n)));
+  if(!on){hint.textContent=COLMODE[colMode].blurb;return;}
+  const parts=[];
+  if(fVal){const v=VALS.find(x=>x[0]===fVal);parts.push(`name "${v[1].toLowerCase()}" in a mandate that was read`);}
+  if(fChain)parts.push(`have a named case in ${CHAINS.find(x=>x[0]===fChain)[1].toLowerCase()}`);
+  if(fWho)parts.push(fWho==="one"?"can be used by one actor alone":fWho==="many"?"need several parties to commit":"are outside Canada's control");
+  const byStage=[1,2,3,4,5].map(s=>hs.filter(n=>n.sg.includes(s)).length);
+  let t=`${hs.length} of ${N.length} instruments ${parts.join(" and ")}. By stage reached: mine ${byStage[0]}, process ${byStage[1]}, component ${byStage[2]}, assembly ${byStage[3]}, end use ${byStage[4]}.`;
+  if(fVal){const unread=N.filter(n=>n.st==="u"&&(!fChain||n.ch.includes(fChain))&&(!fWho||n.w===fWho)).length;
+    t+=` ${unread} more are unread, so they may name it too.`;
+    if(fVal==="I")t+=" Outside the strategy itself, no mandate that was read names inclusion.";}
+  hint.textContent=t;
+}
+function fill(n){
+  detail.style.setProperty("--lc",`var(--l-${n.l})`);
+  const vals=VALS.map(v=>`<span class="val ${n.v.includes(v[0])?"on":""}" title="${v[2]}">${v[1]}</span>`).join("");
+  const stages=n.sg.map(s=>STAGES[s][0]).join(", ");
+  detail.innerHTML=`<h2>${n.t}</h2><p class="dsub">${KIND[n.k][1]}</p>
+   <div class="tags"><span class="tag ${n.st}">${STLAB[n.st]}</span><span class="tag">${WHO.find(w=>w[0]===n.w)[1]}</span><span class="tag">${LM[n.l][1]}</span></div>
+   <dl>
+    <dt>What it is</dt><dd>${n.what}</dd>
+    <dt>Decided by</dt><dd>${n.dec}</dd>
+    <dt>Method</dt><dd>${METHOD[n.m]}</dd>
+    <dt>Values its mandate names</dt><dd>${n.st==="u"?"Unknown: mandate not read":`<div class="vals">${vals}</div>`}</dd>
+    <dt>Stages it reaches</dt><dd>${stages}</dd>
+    ${n.size?`<dt>Size and dates</dt><dd>${n.size}</dd>`:""}
+    <dt>Cases in the three chains</dt><dd>${n.cases||"None identified."}</dd>
+    <dt>Sources</dt><dd>${n.src.map(s=>s[1]?`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`:s[0]).join("; ")}</dd>
+   </dl><p class="note">${n.note}</p>`;
+}
+function draw(){
+  const cb=canvas.getBoundingClientRect();
+  wires.setAttribute("viewBox",`0 0 ${cb.width} ${cb.height}`);
+  wires.innerHTML=E.map(([a,b,dash])=>{
+    const A=document.querySelector("#n-"+a+" .disc"),B=document.querySelector("#n-"+b+" .disc");if(!A||!B)return"";
+    const ra=A.getBoundingClientRect(),rb=B.getBoundingClientRect();
+    const ax=ra.left+ra.width/2-cb.left,ay=ra.top+ra.height/2-cb.top,bx=rb.left+rb.width/2-cb.left,by=rb.top+rb.height/2-cb.top;
+    const dx=bx-ax,dy=by-ay,len=Math.hypot(dx,dy)||1,r=21;
+    const x1=ax+dx/len*r,y1=ay+dy/len*r,x2=bx-dx/len*(r+4),y2=by-dy/len*(r+4);
+    return `<path d="M${x1} ${y1} L ${x2} ${y2}" fill="none" stroke="var(--ink-faint)" stroke-width="1.4" ${dash?'stroke-dasharray="3 3"':''} marker-end="url(#ar)"/>`;
+  }).join("");
+}
+function chipRow(el,items,get,set,cls){
+  items.forEach(([k,lab])=>{
+    const b=document.createElement("button");b.type="button";b.className="chip"+(cls?" "+cls:"");b.textContent=lab;b.setAttribute("aria-pressed",get()===k?"true":"false");
+    b.addEventListener("click",()=>{const on=get()!==k||cls==="mode";set(on?k:null);
+      el.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed","false"));if(on)b.setAttribute("aria-pressed","true");
+      if(cls==="mode")build();else apply();});
+    el.appendChild(b);});
+}
+fetch("data/data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data/data.json not found");return r.json();}).then(D=>{
+if(!D.national_instruments||!D.national_instruments.length)throw new Error("the national_instruments tab is empty");
+const SRC=Object.fromEntries((D.national_sources||[]).map(x=>[x.source_id,[esc(x.short_name),esc(x.url)]]));
+N=D.national_instruments.map(r=>({id:r.instrument_id,t:esc(r.name),l:r.lane,c:+r.main_stage,sg:list(r.stages_reached).map(Number),k:r.kind,m:r.method,w:r.who_must_commit,
+  v:list(r.values_named),ch:list(r.chains),st:STC[r.status]||"u",dec:esc(r.decider),what:esc(r.what),size:esc(r.size),cases:esc(r.cases),note:esc(r.note),
+  src:list(r.source_ref).map(i=>SRC[i]).filter(Boolean)})).filter(n=>LM[n.l]&&KIND[n.k]&&METHOD[n.m]);
+E=(D.national_edges||[]).map(x=>[x.from_instrument_id,x.to_instrument_id,x.certainty==="unverified"]);
+if(!N.find(n=>n.id===sel))sel=N[0].id;
+document.getElementById("foot").insertAdjacentHTML("beforeend",`<p>Last built ${esc(D.built)}. <a href="status.html">Data status</a>.</p>`);
+chipRow($("colmode"),Object.entries(COLMODE).map(([k,v])=>[k,v.n]),()=>colMode,v=>{colMode=v;},"mode");
+chipRow($("valchips"),VALS.map(v=>[v[0],v[1]]),()=>fVal,v=>{fVal=v;});
+chipRow($("chainchips"),CHAINS,()=>fChain,v=>{fChain=v;});
+chipRow($("whochips"),WHO,()=>fWho,v=>{fWho=v;});
+Object.values(KIND).forEach(([g,lab])=>$("legend").insertAdjacentHTML("beforeend",`<span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#${g}"/></svg>${lab}</span>`));
+$("legend").insertAdjacentHTML("beforeend",`<span><i class="ring"></i>Solid ring: mandate read</span><span><i class="ring" style="border-style:dashed"></i>Dashed: secondary or partial source</span><span><i class="ring" style="border-style:dotted;border-color:var(--ink-faint)"></i>Dotted grey: not read</span>`);
+const cnt=s=>N.filter(n=>n.st===s).length;
+$("counts").innerHTML=`<span><b>${N.length}</b> instruments</span><span><b>${cnt("v")}</b> with the mandate read</span><span><b>${cnt("p")}</b> from secondary or partial sources</span><span><b>${cnt("u")}</b> not read</span><span><b>${N.filter(n=>n.w==="many").length}</b> need several parties to commit</span>`;
+build();fill(N.find(n=>n.id===sel));mark();
+window.addEventListener("resize",draw);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+setTimeout(draw,300);
+}).catch(err=>{hint.textContent="The data could not be loaded ("+err.message+"). See the data status page.";});
+</script>
+</body>
+</html>
