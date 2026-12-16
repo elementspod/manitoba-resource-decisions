@@ -1,14 +1,14 @@
 {
- "built": "2026-12-16 17:02 UTC",
+ "built": "2026-12-16 18:16 UTC",
  "counts": {
   "sites": 50,
   "routes": 7,
   "orgs": 16,
-  "instruments": 26,
-  "edges": 30,
-  "concerns": 12,
-  "admissibility": 107,
-  "sources": 42,
+  "instruments": 42,
+  "edges": 38,
+  "concerns": 20,
+  "admissibility": 169,
+  "sources": 46,
   "events": 80,
   "statements": 0,
   "elements": 30,
@@ -1199,7 +1199,9 @@
    "y": 0,
    "status": "provisional",
    "note": "The only step with no public record, and everything downstream traces back to it.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "pr-tsr",
@@ -1223,7 +1225,9 @@
    "y": 0,
    "status": "verified",
    "note": "Filed 4 November 2025. The filing is confirmed; the tariff basis is not.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "fed-fund",
@@ -1247,7 +1251,9 @@
    "y": 11,
    "status": "provisional",
    "note": "Wide intake, no assessment, almost nothing published. Runs throughout rather than stopping here.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "fed-desig",
@@ -1271,7 +1277,9 @@
    "y": 12,
    "status": "no order made",
    "note": "The entire federal lane hangs on this one order. None has been made, and nothing has to happen before one could be.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "mb-eap",
@@ -1295,7 +1303,9 @@
    "y": 2,
    "status": "verified",
    "note": "Above 230 kV is Class 3 and the Minister decides; 115 to 230 kV is Class 2 and the Director does. The voltage has not been published, so the whole Manitoba lane's shape is undetermined.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "Mines other than pits and quarries are Class 2, and the director decides. Potash mines are Class 3, and the minister decides. Where a hearing has been or will be held, the minister may take the decision over (s.11.1)."
   },
   {
    "instrument_id": "nu-npc",
@@ -1319,7 +1329,9 @@
    "y": 6,
    "status": "verified",
    "note": "Tested against the regional plan, since the 2023 territory-wide plan was jointly rejected in July 2026.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "fed-cer",
@@ -1343,7 +1355,9 @@
    "y": 11,
    "status": "no order made",
    "note": "Would be the widest single federal forum available. Inactive because nobody has made the designation order.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "mb-reg",
@@ -1367,7 +1381,9 @@
    "y": 2,
    "status": "verified",
    "note": "Everything can come in and nothing goes out — but s.12(6) compels reasons for the decision NOT to hold a hearing.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "For a Class 2 mine, the director may recommend a hearing after an objection. If the director does not, the objector is owed written reasons and notice of a right of appeal to the minister (s.11(10))."
   },
   {
    "instrument_id": "mb-tac",
@@ -1391,7 +1407,9 @@
    "y": 3,
    "status": "candidate",
    "note": "Each department answers within its mandate. Nothing holds several mandates together.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "In file 6275 eight departments commented. Two water sections disagree on whether a water licence is needed, and the Mines Branch says a 25-year life is not reasonable without a reserve estimate. The record shows no step that reconciles departmental views."
   },
   {
    "instrument_id": "mb-crown",
@@ -1415,7 +1433,9 @@
    "y": 4,
    "status": "provisional",
    "note": "A rights channel, not a values channel.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "For minerals, draft departmental procedures from about 2008 and protocols signed with some Nations set response times. Under them, rights already granted stay valid whatever consultation finds, and reports go to the community, not the public."
   },
   {
    "instrument_id": "nu-screen",
@@ -1439,7 +1459,9 @@
    "y": 6,
    "status": "verified",
    "note": "The only confirmed hard gate on the map, and wider than first recorded: a permit issued in breach is void, not merely irregular.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "nu-min1",
@@ -1463,7 +1485,9 @@
    "y": 6,
    "status": "verified",
    "note": "Who reviews the project is a discretionary choice made before the review begins.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "mb-cec",
@@ -1487,7 +1511,9 @@
    "y": 2,
    "status": "verified",
    "note": "Broad admissibility and compelled reasons on departure — and entirely optional.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "For a Class 2 mine the basis is ss.11(9)–(10) with ss.6(5) and 7. Sio Silica is the only mineral project in the Commission's record. The Commission said a Class 2 review does not require cumulative effects."
   },
   {
    "instrument_id": "nu-scope",
@@ -1511,7 +1537,9 @@
    "y": 6,
    "status": "verified",
    "note": "The pairing with route selection is the cleanest comparison on this map.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "nu-panel",
@@ -1535,7 +1563,9 @@
    "y": 7,
    "status": "verified",
    "note": "The only body anywhere on this map with a mandate over the full 1,200 km corridor.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "nu-hearing",
@@ -1559,7 +1589,9 @@
    "y": 6,
    "status": "verified",
    "note": "Section 103(c) makes residents' priorities and values a mandatory statutory factor. Nothing in Manitoba law has an equivalent.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "mb-lic",
@@ -1583,7 +1615,9 @@
    "y": 2,
    "status": "verified",
    "note": "Everything becomes one answer here. Section 12.0.2 gives climate a statutory foothold no other value in this Act enjoys.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "Written reasons are required for a refusal (s.11(12)) and where Commission recommendations are not reflected (s.11(13)); none for issuing. Sio Silica's first application was refused by the minister on 16 February 2024."
   },
   {
    "instrument_id": "nu-cert",
@@ -1607,7 +1641,9 @@
    "y": 6,
    "status": "verified",
    "note": "The sharpest thing on this map. Socio-economic considerations are mandatory at review under s.103(c), then singled out at s.108 as the one class of term a Minister may vary without stating a ground.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "nu-water",
@@ -1631,7 +1667,9 @@
    "y": 7,
    "status": "provisional",
    "note": "Whether a transmission corridor triggers it at all is unconfirmed.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "nu-iol",
@@ -1655,7 +1693,9 @@
    "y": 8,
    "status": "candidate",
    "note": "NuPPAA defines a regulatory authority as a public body, so the s.75 gate may not bind a private landowner — while s.74 still prohibits carrying out the project before assessment.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "nu-arch",
@@ -1679,7 +1719,9 @@
    "y": 9,
    "status": "candidate",
    "note": "Unverified. No party in the record has raised heritage as a concern.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line",
+   "mine_note": ""
   },
   {
    "instrument_id": "fed-fish",
@@ -1703,7 +1745,9 @@
    "y": 11,
    "status": "provisional",
    "note": "Subject to the Nunavut screening gate, which binds federal authorities in the territory.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": ""
   },
   {
    "instrument_id": "fed-mbca",
@@ -1727,7 +1771,9 @@
    "y": 12,
    "status": "provisional",
    "note": "Unverified.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": ""
   },
   {
    "instrument_id": "mb-noa",
@@ -1751,7 +1797,9 @@
    "y": 2,
    "status": "provisional",
    "note": "Legal basis checked against the Act (s.14) on 16 Oct 2026. Recorded for mineral-project histories (Wanipigow, Tanco, Minago, MacLellan).",
-   "source_ref": "src-mb-ea"
+   "source_ref": "src-mb-ea",
+   "track": "both",
+   "mine_note": "Decided within 21 days as minor or major, with no formal test. Sio Silica proposes to license years 0 to 4 and add each later four-year block this way. 32 of the 80 recorded events on this site's map are notices of alteration."
   },
   {
    "instrument_id": "mb-appeal",
@@ -1775,7 +1823,9 @@
    "y": 3,
    "status": "provisional",
    "note": "Legal basis checked against the Act (ss.27–28) on 16 Oct 2026. Recorded for the Tanco licence appeals.",
-   "source_ref": "src-mb-ea"
+   "source_ref": "src-mb-ea",
+   "track": "both",
+   "mine_note": "A director's decision is appealed to the minister, who must refer licence decisions to Cabinet (s.27). A minister's decision is appealed to the same minister, who refers it to Cabinet, which decides (s.28). The Tanco appeals were dismissed by Cabinet order in 2025."
   },
   {
    "instrument_id": "fed-ia",
@@ -1799,7 +1849,425 @@
    "y": 12,
    "status": "candidate",
    "note": "Added 8 Oct 2026 for the Lynn Lake gold project (decision statement March 2023). Distinct from fed-cer, which is the Energy Regulator route for the Kivalliq line.",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both",
+   "mine_note": "Applies only above set sizes: a new metal mine at 5,000 tonnes of ore a day, a rare-earth mine at 2,500, a quarry or sand pit at 3.5 million tonnes a year. Requests to designate Sio Silica's first project were refused in 2020 and 2021."
+  },
+  {
+   "instrument_id": "mb-claim",
+   "name": "Mineral claim: staking and recording",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.61–68, 73–74, 77. Staking rules are in a regulation that has not been read.",
+   "takes_in": "Ground staked with posts on open Crown mineral land; an application within 30 days.",
+   "can_produce": "A recorded claim: the exclusive right to explore for and develop Crown minerals other than quarry minerals. Refusal only if the rules were not followed or the land is already held.",
+   "decider": "Mining recorder; the director on referral",
+   "public_record": "Recorded claims are shown on the province's online map",
+   "written_reasons": "None found",
+   "assessment_method": "check",
+   "assessment_method_label": "Completeness or conformity check against written criteria",
+   "assessment_method_note": "The recorder must record a claim that follows the rules. There is no test of whether the claim is a good idea.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 6,
+   "stage_label": "Getting mineral rights",
+   "x": 6,
+   "y": 1,
+   "status": "provisional",
+   "note": "No step in the Act weighs other uses of the land or Indigenous rights before the right is granted. Under draft departmental procedures, communities are sent maps of nearby claims every three months, after the fact.",
+   "source_ref": "src-mb-mma",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-mel",
+   "name": "Mineral exploration licence",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.51–57.",
+   "takes_in": "An application to the recorder from the holder of a prospecting licence.",
+   "can_produce": "A licence with the exclusive right to explore a larger area, required work each year, and conversion to claims.",
+   "decider": "Mining recorder receives; the director issues",
+   "public_record": "Not established",
+   "written_reasons": "None found",
+   "assessment_method": "check",
+   "assessment_method_label": "Completeness or conformity check against written criteria",
+   "assessment_method_note": "Issued on application. Cabinet may name areas where no licence can be granted.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 6,
+   "stage_label": "Getting mineral rights",
+   "x": 6,
+   "y": 2,
+   "status": "provisional",
+   "note": "Draft departmental procedures say a notice letter goes to communities whose rights may be affected, with 30 or 45 days to respond. Whether this is current practice is unconfirmed.",
+   "source_ref": "src-mb-mma",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-withdraw",
+   "name": "Withdrawal of land from staking",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act s.14.",
+   "takes_in": "The minister's own initiative.",
+   "can_produce": "An order closing open Crown mineral land to exploration, staking and lease, fully, partly, or for named minerals.",
+   "decider": "Minister",
+   "public_record": "Not established how orders are published",
+   "written_reasons": "None; no grounds are stated in the Act",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "The Act gives no criteria and no way for anyone to ask for it.",
+   "kind": "switch",
+   "kind_label": "Discretionary switch — no criteria published",
+   "stage": 6,
+   "stage_label": "Getting mineral rights",
+   "x": 6,
+   "y": 3,
+   "status": "provisional",
+   "note": "The only general power at this stage to set mineral rights against other uses of land.",
+   "source_ref": "src-mb-mma",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-qperm",
+   "name": "Quarry permit",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.128, 133–138; Quarry Minerals Regulation 65/92 (regulation not read).",
+   "takes_in": "An application to the director.",
+   "can_produce": "A permit for up to three years on the director's terms; renewal; suspension or cancellation for breach, or where continued operation is not in the public interest or harms third parties.",
+   "decider": "Director of Mines",
+   "public_record": "Not established",
+   "written_reasons": "Yes, on refusal (s.133(3))",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "The director 'may' issue. The only refusal ground spelled out is an unremedied contravention.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 6,
+   "stage_label": "Getting mineral rights",
+   "x": 6,
+   "y": 4,
+   "status": "provisional",
+   "note": "The path for sand, gravel and stone taken from an open pit. No staking and no entitlement. Sio Silica lifts its sand through wells and is on the claims path; why is not explained in any public document.",
+   "source_ref": "src-mb-mma",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-qlease",
+   "name": "Quarry lease",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.139–143.",
+   "takes_in": "An application to the minister, or conversion of a renewable quarry permit.",
+   "can_produce": "A ten-year exclusive right to named Crown quarry minerals.",
+   "decider": "Minister",
+   "public_record": "Not established",
+   "written_reasons": "None found",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "The minister 'may' grant. No criteria in the Act.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 6,
+   "stage_label": "Getting mineral rights",
+   "x": 6,
+   "y": 5,
+   "status": "provisional",
+   "note": "Quarries other than aggregate quarries need a closure plan the director accepts (s.128(3)). Pits and quarries appear in no class of the Classes of Development Regulation, so on the face of the regulation an open-pit sand quarry needs no Environment Act licence by class. How Wanipigow was classified has not been checked.",
+   "source_ref": "src-mb-mma;src-mb-cdr",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-wp",
+   "name": "Exploration work permit",
+   "jurisdiction": "mbo",
+   "jurisdiction_label": "Manitoba: water and land",
+   "legal_basis": "The Crown Lands Act s.7(1)(b), according to the application form. The Act has not been read.",
+   "takes_in": "An application through the Permit Office: maps, a work plan, records of Indigenous engagement, heritage screening.",
+   "can_produce": "A written decision; a permit for up to three years plus a renewal of up to two; site conditions such as no work in hunting season.",
+   "decider": "The department; the signing official is not named",
+   "public_record": "Not established",
+   "written_reasons": "A written decision is stated; reasons are not",
+   "assessment_method": "expert",
+   "assessment_method_label": "Expert judgment within a single mandate",
+   "assessment_method_note": "Several unnamed branches review the plan, each within its own remit. No criteria or service standard is published.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 7,
+   "stage_label": "Exploration",
+   "x": 7,
+   "y": 1,
+   "status": "candidate",
+   "note": "Where most early checks happen, including Crown–Indigenous consultation. Draft procedures give communities 10 to 30 days to respond by activity; with no response the department proceeds. Not needed on private land.",
+   "source_ref": "",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-bore",
+   "name": "Borehole licence",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.96–97; Drilling Regulation 63/92 (regulation not read).",
+   "takes_in": "An application to the director.",
+   "can_produce": "A licence, with conditions to protect aquifers or the environment (s.96(1)); refusal.",
+   "decider": "Director of Mines",
+   "public_record": "Not established",
+   "written_reasons": "Not established",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "The Act allows conditions to protect aquifers but states no test.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 7,
+   "stage_label": "Exploration",
+   "x": 7,
+   "y": 2,
+   "status": "provisional",
+   "note": "Sio Silica extracts under borehole licences. In file 6275 the province's groundwater section asked the company to confirm which Acts govern drilling, reinjection and abandonment.",
+   "source_ref": "src-mb-mma;src-reg-6275",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-aep",
+   "name": "Advanced exploration: notice and closure plan",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act s.74(2)–(5); Mine Closure Regulation 67/99 ss.3–4.",
+   "takes_in": "A notice and a closure plan with security, at least 30 days before work such as a bulk sample of 500 tonnes or more, a shaft or an all-weather road.",
+   "can_produce": "The director's approval of the plan and acceptance of the security; required changes.",
+   "decider": "Director of Mines",
+   "public_record": "Not addressed in the regulation",
+   "written_reasons": "None in the regulation",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "The regulation gives no approval criteria. A 2001 guideline with no legal force is the nearest thing.",
+   "kind": "gate",
+   "kind_label": "Gate — blocks everything downstream",
+   "stage": 7,
+   "stage_label": "Exploration",
+   "x": 7,
+   "y": 3,
+   "status": "provisional",
+   "note": "The bridge between exploration and mine development.",
+   "source_ref": "src-mb-mma;src-mb-mcr",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-mlease",
+   "name": "Mineral lease",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.102–110.",
+   "takes_in": "An application from the holder of a recorded claim in good standing, with an ore body found and an intent to produce.",
+   "can_produce": "A 21-year lease with exclusive rights to minerals other than quarry minerals. Renewal is an entitlement if the holder complies.",
+   "decider": "Minister",
+   "public_record": "Not established",
+   "written_reasons": "None found",
+   "assessment_method": "check",
+   "assessment_method_label": "Completeness or conformity check against written criteria",
+   "assessment_method_note": "The minister 'shall' issue once the conditions in s.104 are met. Refusal only for non-compliance after a written demand.",
+   "kind": "gate",
+   "kind_label": "Gate — blocks everything downstream",
+   "stage": 8,
+   "stage_label": "Mine development",
+   "x": 8,
+   "y": 1,
+   "status": "provisional",
+   "note": "Production needs the lease (s.102(1)). Sio Silica says its claims in the 6275 site are being converted to leases.",
+   "source_ref": "src-mb-mma;src-reg-6275",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-111",
+   "name": "Notice to mine, mining plans and closure security",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.111, 115, 127, 187–195; Mine Closure Regulation 67/99.",
+   "takes_in": "A notice, mining plans and schedules including proposed processing in Manitoba, a closure plan and rehabilitation security, at least 60 days before mining.",
+   "can_produce": "Acceptance of the plans, approval of the closure plan, acceptance of the security as sufficient, or required changes.",
+   "decider": "Director of Mines",
+   "public_record": "Not addressed in the Act or regulation",
+   "written_reasons": "None found",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "The director must review 'with due diligence' (s.111(5)). No approval criteria and no formula for the security. Under a 2001 guideline the amount starts from the company's own estimate, and a credit rating can stand in for security.",
+   "kind": "gate",
+   "kind_label": "Gate — blocks everything downstream",
+   "stage": 8,
+   "stage_label": "Mine development",
+   "x": 8,
+   "y": 2,
+   "status": "provisional",
+   "note": "Mining cannot start until this is done (s.111(2)). Nothing requires the plans or the decision to be published.",
+   "source_ref": "src-mb-mma;src-mb-mcr",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-board",
+   "name": "Mining Board",
+   "jurisdiction": "mbm",
+   "jurisdiction_label": "Manitoba: mining law",
+   "legal_basis": "The Mines and Minerals Act ss.28–35, 145–159.",
+   "takes_in": "Referred disputes, including between holders and the minister, director or recorder; surface access and compensation on private land.",
+   "can_produce": "Orders, final unless the board varies them.",
+   "decider": "Mining Board (three or more members, no government staff)",
+   "public_record": "Orders are filed with the recorder",
+   "written_reasons": "Yes, within 60 days, or 30 days after a hearing",
+   "assessment_method": "hearing",
+   "assessment_method_label": "Hearing — evidence, testimony, cross-examination",
+   "assessment_method_note": "A tribunal that hears the parties and gives written reasons.",
+   "kind": "decide",
+   "kind_label": "Decision — binding outcome",
+   "stage": 8,
+   "stage_label": "Mine development",
+   "x": 8,
+   "y": 3,
+   "status": "provisional",
+   "note": "Appeal to the Court of King's Bench on law, jurisdiction or natural justice only. On private land, surface access needs the owner's consent or a board order (s.154).",
+   "source_ref": "src-mb-mma",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-intent",
+   "name": "Intent to Apply",
+   "jurisdiction": "mb",
+   "jurisdiction_label": "Manitoba",
+   "legal_basis": "The department's Intent to Apply Guide. No section of the Environment Act was found for it.",
+   "takes_in": "Preliminary project information; engagement done or planned.",
+   "can_produce": "A written preliminary assessment to the proponent, with recommendations on engagement and consultation; notice to identified Nations where the department thinks it appropriate.",
+   "decider": "The department (lead reviewer)",
+   "public_record": "None: not publicly posted",
+   "written_reasons": "Not applicable",
+   "assessment_method": "expert",
+   "assessment_method_label": "Expert judgment within a single mandate",
+   "assessment_method_note": "The department forms a first view of effects on Aboriginal and treaty rights and of which Nations are affected.",
+   "kind": "frame",
+   "kind_label": "Framing — fixes what later steps can argue about",
+   "stage": 0,
+   "stage_label": "Before application",
+   "x": 0,
+   "y": 1,
+   "status": "candidate",
+   "note": "An unpublished step before the public one. 'Should' submit; not stated as mandatory.",
+   "source_ref": "",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-fast",
+   "name": "Fast-track pathway (announced)",
+   "jurisdiction": "mb",
+   "jurisdiction_label": "Manitoba",
+   "legal_basis": "None found. Announced on 15 September 2026 as 'being implemented'. The Environment Act and its regulations contain no fast-track or risk-based provision.",
+   "takes_in": "Not established: what counts as an 'advanced project' is not public.",
+   "can_produce": "Not established: which steps it removes, merges or runs in parallel is not public.",
+   "decider": "Not established",
+   "public_record": "News release only",
+   "written_reasons": "Not established",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "No instrument, so no method.",
+   "kind": "switch",
+   "kind_label": "Discretionary switch — no criteria published",
+   "stage": 0,
+   "stage_label": "Before application",
+   "x": 0,
+   "y": 2,
+   "status": "candidate",
+   "note": "Framed in economic terms under a critical minerals label. Tanco is not on it. See the national layer for the federal equivalents.",
+   "source_ref": "",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-water",
+   "name": "Water rights licence",
+   "jurisdiction": "mbo",
+   "jurisdiction_label": "Manitoba: water and land",
+   "legal_basis": "The Water Rights Act ss.3, 5–10, 14 (read to s.21 only).",
+   "takes_in": "An application to use or divert water, including groundwater.",
+   "can_produce": "A licence with conditions; refusal if an aquatic ecosystem would be harmed (s.9.1(2)); deferral.",
+   "decider": "Minister",
+   "public_record": "Notice in a local paper only if the minister directs (s.6(3))",
+   "written_reasons": "Not found",
+   "assessment_method": "minjudge",
+   "assessment_method_label": "Ministerial judgment on a record",
+   "assessment_method_note": "The Act ranks uses: domestic, municipal, agricultural, industrial, irrigation, other (s.9). This is one of the few places where the law itself sets an order between uses.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 5,
+   "stage_label": "Downstream permits",
+   "x": 5,
+   "y": 1,
+   "status": "provisional",
+   "note": "A Municipal Board hearing follows a directed notice. In file 6275, two provincial water sections disagree on whether a licence is needed at all.",
+   "source_ref": "src-mb-wra;src-reg-6275",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-gww",
+   "name": "Groundwater reinjection authorization",
+   "jurisdiction": "mbo",
+   "jurisdiction_label": "Manitoba: water and land",
+   "legal_basis": "The Groundwater and Water Well Act and its Well Standards Regulation. Neither has been read.",
+   "takes_in": "A proposal to return water to an aquifer.",
+   "can_produce": "An authorization.",
+   "decider": "Not established",
+   "public_record": "Not established",
+   "written_reasons": "Not established",
+   "assessment_method": "standard",
+   "assessment_method_label": "Compliance with technical standards",
+   "assessment_method_note": "Assumed to be a test against well standards. Not confirmed.",
+   "kind": "permit",
+   "kind_label": "Permit — narrow authorisation",
+   "stage": 5,
+   "stage_label": "Downstream permits",
+   "x": 5,
+   "y": 2,
+   "status": "candidate",
+   "note": "The Clean Environment Commission flagged a possible conflict with the ban on wells that let aquifers mix, and noted it was outside its terms of reference (2023 report).",
+   "source_ref": "src-cec-silica",
+   "track": "mine",
+   "mine_note": ""
+  },
+  {
+   "instrument_id": "mb-muni",
+   "name": "Municipal land-use approval",
+   "jurisdiction": "mun",
+   "jurisdiction_label": "Municipality",
+   "legal_basis": "The Planning Act and the municipality's zoning by-law. Neither has been read.",
+   "takes_in": "A conditional-use or rezoning application.",
+   "can_produce": "Conditional-use approval; a zoning amendment.",
+   "decider": "Municipal council; the Municipal Board on appeal",
+   "public_record": "Not established",
+   "written_reasons": "Not established",
+   "assessment_method": "discret",
+   "assessment_method_label": "Discretion — no published method",
+   "assessment_method_note": "A vote of elected councillors. The method the Planning Act sets has not been read.",
+   "kind": "decide",
+   "kind_label": "Decision — binding outcome",
+   "stage": 5,
+   "stage_label": "Downstream permits",
+   "x": 5,
+   "y": 3,
+   "status": "candidate",
+   "note": "In the Sio Silica case Springfield council voted against twice and was overruled by the Municipal Board. A provincial planning letter in file 6275 says parts of the 25-year area need rezoning before permits.",
+   "source_ref": "src-reg-6275",
+   "track": "mine",
+   "mine_note": ""
   }
  ],
  "edges": [
@@ -2012,6 +2480,62 @@
    "dependency": "conditional",
    "basis": "",
    "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-mel",
+   "to_instrument_id": "mb-claim",
+   "dependency": "conditional",
+   "basis": "MMA s.55: a licence may be converted to claims",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-claim",
+   "to_instrument_id": "mb-wp",
+   "dependency": "conditional",
+   "basis": "Work beyond hand tools on Crown land needs a permit",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-claim",
+   "to_instrument_id": "mb-bore",
+   "dependency": "conditional",
+   "basis": "MMA s.96: drilling needs a licence",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-claim",
+   "to_instrument_id": "mb-aep",
+   "dependency": "conditional",
+   "basis": "MMA s.74(2): advanced exploration on a claim",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-claim",
+   "to_instrument_id": "mb-mlease",
+   "dependency": "always",
+   "basis": "MMA s.104: a lease is applied for by the holder of a recorded claim",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-mlease",
+   "to_instrument_id": "mb-111",
+   "dependency": "always",
+   "basis": "MMA ss.102(1), 111: production needs the lease and the filings",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-qperm",
+   "to_instrument_id": "mb-qlease",
+   "dependency": "conditional",
+   "basis": "MMA s.139(3): conversion of a renewable permit",
+   "status": "candidate"
+  },
+  {
+   "from_instrument_id": "mb-intent",
+   "to_instrument_id": "mb-eap",
+   "dependency": "conditional",
+   "basis": "Intent to Apply Guide: 'should', not required",
+   "status": "candidate"
   }
  ],
  "concerns": [
@@ -2022,7 +2546,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "inuit",
@@ -2031,7 +2556,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "cari",
@@ -2040,7 +2566,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "sov",
@@ -2049,7 +2576,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "rate",
@@ -2058,7 +2586,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "jobs",
@@ -2067,7 +2596,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "both"
   },
   {
    "concern_id": "fin",
@@ -2076,7 +2606,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "verified",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "wild",
@@ -2085,7 +2616,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "candidate",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "reliab",
@@ -2094,7 +2626,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "candidate",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "redund",
@@ -2103,7 +2636,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "candidate",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "nat",
@@ -2112,7 +2646,8 @@
    "kind": "",
    "first_stated_by": "",
    "status": "candidate",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
   },
   {
    "concern_id": "route",
@@ -2121,7 +2656,88 @@
    "kind": "",
    "first_stated_by": "",
    "status": "candidate",
-   "source_ref": ""
+   "source_ref": "",
+   "track": "line"
+  },
+  {
+   "concern_id": "water",
+   "label": "Groundwater and drinking water",
+   "definition": "Whether the project puts an aquifer or a water supply at risk.",
+   "kind": "mixed",
+   "first_stated_by": "",
+   "status": "verified",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "rights",
+   "label": "Treaty and Aboriginal rights",
+   "definition": "Effects on the exercise of rights protected by section 35.",
+   "kind": "evaluative",
+   "first_stated_by": "",
+   "status": "verified",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "local",
+   "label": "Local say",
+   "definition": "Whether residents and the municipality can stop or shape a project near them.",
+   "kind": "evaluative",
+   "first_stated_by": "",
+   "status": "verified",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "sacred",
+   "label": "Sacred and heritage sites",
+   "definition": "Harm to places of cultural or spiritual importance.",
+   "kind": "evaluative",
+   "first_stated_by": "",
+   "status": "verified",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "closure",
+   "label": "Closure and who pays",
+   "definition": "Whether the site will be cleaned up, and whether money is set aside for it.",
+   "kind": "mixed",
+   "first_stated_by": "",
+   "status": "candidate",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "cumul",
+   "label": "Cumulative effects",
+   "definition": "The combined effect of this project with others, past and planned.",
+   "kind": "factual",
+   "first_stated_by": "",
+   "status": "verified",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "market",
+   "label": "Where the material goes",
+   "definition": "What the mineral will be used for and where it will be processed.",
+   "kind": "factual",
+   "first_stated_by": "",
+   "status": "candidate",
+   "source_ref": "",
+   "track": "mine"
+  },
+  {
+   "concern_id": "supply",
+   "label": "Critical mineral supply",
+   "definition": "Whether the project adds to a supply the government calls critical.",
+   "kind": "evaluative",
+   "first_stated_by": "",
+   "status": "candidate",
+   "source_ref": "",
+   "track": "mine"
   }
  ],
  "admissibility": [
@@ -2980,6 +3596,502 @@
    "basis": "",
    "confidence": "",
    "coder": ""
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-bore",
+   "can_enter": "yes",
+   "basis": "MMA s.96(1): conditions to protect aquifers",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-water",
+   "can_enter": "yes",
+   "basis": "Water Rights Act ss.9, 9.1(2)",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-gww",
+   "can_enter": "yes",
+   "basis": "Well standards; basis unread",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-eap",
+   "can_enter": "yes",
+   "basis": "Proposal must describe effects",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-reg",
+   "can_enter": "yes",
+   "basis": "No content filter on comments",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-tac",
+   "can_enter": "yes",
+   "basis": "Groundwater section comments in file 6275",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-cec",
+   "can_enter": "yes",
+   "basis": "Central to the 2023 Sio Silica hearing",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-lic",
+   "can_enter": "yes",
+   "basis": "The 2024 refusal turned on it",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-noa",
+   "can_enter": "yes",
+   "basis": "Significance of changed effects",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-appeal",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "fed-ia",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-claim",
+   "can_enter": "no",
+   "basis": "No merits test in the Act",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-mlease",
+   "can_enter": "no",
+   "basis": "Minister 'shall' issue",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "water",
+   "instrument_id": "mb-111",
+   "can_enter": "unclear",
+   "basis": "No approval criteria",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-crown",
+   "can_enter": "yes",
+   "basis": "Section 35",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-mel",
+   "can_enter": "yes",
+   "basis": "Draft procedures: notice letter",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-wp",
+   "can_enter": "yes",
+   "basis": "Consultation is a step in the permit",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-aep",
+   "can_enter": "yes",
+   "basis": "Draft procedures: up to three months of consultation",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-intent",
+   "can_enter": "yes",
+   "basis": "Preliminary view on rights",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-eap",
+   "can_enter": "yes",
+   "basis": "Report guidelines ask for effects on Indigenous communities",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-reg",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-cec",
+   "can_enter": "yes",
+   "basis": "The Métis Federation intervened on Sio Silica",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-lic",
+   "can_enter": "yes",
+   "basis": "s.12.0.1: may take consultation into account",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "fed-ia",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-claim",
+   "can_enter": "no",
+   "basis": "Maps sent after the fact; no consultation",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-mlease",
+   "can_enter": "unclear",
+   "basis": "Draft procedures list it; the Act says 'shall'",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-111",
+   "can_enter": "unclear",
+   "basis": "Draft procedures list the closure plan",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "rights",
+   "instrument_id": "mb-withdraw",
+   "can_enter": "unclear",
+   "basis": "No criteria",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-muni",
+   "can_enter": "yes",
+   "basis": "Council decides",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-reg",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-cec",
+   "can_enter": "yes",
+   "basis": "Hearings held in the affected towns",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-qperm",
+   "can_enter": "yes",
+   "basis": "MMA s.137: public interest or harm to third parties",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-board",
+   "can_enter": "yes",
+   "basis": "Surface owners: access and compensation",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-lic",
+   "can_enter": "unclear",
+   "basis": "No stated weight for local opposition",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-water",
+   "can_enter": "unclear",
+   "basis": "Hearing only if the minister directs notice",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "local",
+   "instrument_id": "mb-claim",
+   "can_enter": "no",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-wp",
+   "can_enter": "yes",
+   "basis": "Heritage screening in the application",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-tac",
+   "can_enter": "yes",
+   "basis": "Historic Resources Branch comments",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-eap",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-reg",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-cec",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-crown",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "sacred",
+   "instrument_id": "mb-claim",
+   "can_enter": "no",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "closure",
+   "instrument_id": "mb-aep",
+   "can_enter": "yes",
+   "basis": "Mine Closure Regulation",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "closure",
+   "instrument_id": "mb-111",
+   "can_enter": "yes",
+   "basis": "Mine Closure Regulation",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "closure",
+   "instrument_id": "mb-qlease",
+   "can_enter": "yes",
+   "basis": "MMA s.128(3)",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "closure",
+   "instrument_id": "mb-tac",
+   "can_enter": "yes",
+   "basis": "Mines Branch comments",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "closure",
+   "instrument_id": "mb-eap",
+   "can_enter": "yes",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "closure",
+   "instrument_id": "mb-lic",
+   "can_enter": "unclear",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "cumul",
+   "instrument_id": "fed-ia",
+   "can_enter": "yes",
+   "basis": "Not checked against the Act for this page",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "cumul",
+   "instrument_id": "mb-eap",
+   "can_enter": "no",
+   "basis": "Report guidelines do not mention cumulative effects",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "cumul",
+   "instrument_id": "mb-cec",
+   "can_enter": "unclear",
+   "basis": "The Commission said Class 2 does not require it",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "cumul",
+   "instrument_id": "mb-lic",
+   "can_enter": "unclear",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "market",
+   "instrument_id": "mb-111",
+   "can_enter": "yes",
+   "basis": "MMA s.111: plans include proposed processing in Manitoba",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "market",
+   "instrument_id": "mb-tac",
+   "can_enter": "yes",
+   "basis": "Mines Branch commented on reserves and mine life in file 6275",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "market",
+   "instrument_id": "mb-mlease",
+   "can_enter": "unclear",
+   "basis": "Intent to produce",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "market",
+   "instrument_id": "mb-cec",
+   "can_enter": "unclear",
+   "basis": "Left unresolved in the Sio Silica hearing record",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "market",
+   "instrument_id": "mb-eap",
+   "can_enter": "unclear",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "supply",
+   "instrument_id": "mb-fast",
+   "can_enter": "yes",
+   "basis": "The stated purpose of the announcement",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "supply",
+   "instrument_id": "mb-lic",
+   "can_enter": "unclear",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "jobs",
+   "instrument_id": "mb-fast",
+   "can_enter": "yes",
+   "basis": "Framed in economic terms",
+   "confidence": "low",
+   "coder": "claude"
+  },
+  {
+   "concern_id": "jobs",
+   "instrument_id": "mb-111",
+   "can_enter": "unclear",
+   "basis": "",
+   "confidence": "low",
+   "coder": "claude"
   }
  ],
  "sources": [
@@ -3318,6 +4430,38 @@
    "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/10/thompson-mine-complex-transaction-closes-helping-secure-a-stronger-future-for-canadian-nickel.html",
    "tier": "",
    "retrieved": "2026-11-12"
+  },
+  {
+   "source_id": "src-mb-mma",
+   "short_name": "Mines and Minerals Act (MB)",
+   "full_ref": "The Mines and Minerals Act, C.C.S.M. c. M162",
+   "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/m162.php",
+   "tier": "",
+   "retrieved": "2026-11-19"
+  },
+  {
+   "source_id": "src-mb-mcr",
+   "short_name": "Mine Closure Regulation 67/99",
+   "full_ref": "Mine Closure Regulation, Man. Reg. 67/99",
+   "url": "https://web2.gov.mb.ca/laws/regs/current/067-99.php",
+   "tier": "",
+   "retrieved": "2026-11-19"
+  },
+  {
+   "source_id": "src-mb-wra",
+   "short_name": "Water Rights Act (MB)",
+   "full_ref": "The Water Rights Act, C.C.S.M. c. W80",
+   "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/w080.php",
+   "tier": "",
+   "retrieved": "2026-11-19"
+  },
+  {
+   "source_id": "src-mb-cdr",
+   "short_name": "Classes of Development Regulation 164/88",
+   "full_ref": "Classes of Development Regulation, Man. Reg. 164/88",
+   "url": "https://web2.gov.mb.ca/laws/regs/current/164-88.php",
+   "tier": "",
+   "retrieved": "2026-11-19"
   }
  ],
  "events": [
