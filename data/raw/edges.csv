@@ -37,3 +37,11 @@ mb-claim,mb-mlease,always,MMA s.104: a lease is applied for by the holder of a r
 mb-mlease,mb-111,always,"MMA ss.102(1), 111: production needs the lease and the filings",candidate
 mb-qperm,mb-qlease,conditional,MMA s.139(3): conversion of a renewable permit,candidate
 mb-intent,mb-eap,conditional,"Intent to Apply Guide: 'should', not required",candidate
+con-protocol,con-claim,conditional,Protocol template: information letter and 30-day wait where a protocol is signed,candidate
+con-mel,mb-mel,conditional,Draft procedures: notice letter before the licence decision,candidate
+con-wp,mb-wp,conditional,Work permit step 5: the department must be satisfied consultation was carried out,candidate
+con-aep,mb-aep,conditional,Draft procedures: up to three months of consultation,candidate
+con-mine,mb-mlease,conditional,Draft procedures list the mineral lease,candidate
+con-mine,mb-111,conditional,Draft procedures list the closure plan,candidate
+con-mine,mb-lic,conditional,Draft procedures list the Environment Act licence,candidate
+mb-aep,mb-eap,conditional,Unverified: works such as a shaft or bulk sample may count as a Class 2 development. The Classes of Development Regulation has not been checked on this point,candidate

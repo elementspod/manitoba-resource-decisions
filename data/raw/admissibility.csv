@@ -168,3 +168,14 @@ supply,mb-fast,yes,The stated purpose of the announcement,low,claude
 supply,mb-lic,unclear,,low,claude
 jobs,mb-fast,yes,Framed in economic terms,low,claude
 jobs,mb-111,unclear,,low,claude
+rights,con-policy,yes,Section 35,low,claude
+rights,con-protocol,yes,,low,claude
+rights,con-mel,yes,Notice letter,low,claude
+rights,con-wp,yes,,low,claude
+rights,con-aep,yes,,low,claude
+rights,con-mine,yes,,low,claude
+rights,con-claim,no,"Information only, after the fact",low,claude
+sacred,con-wp,yes,Permit conditions,low,claude
+sacred,con-mine,yes,,low,claude
+jobs,con-mine,yes,Accommodation may be economic benefits,low,claude
+closure,con-mine,yes,The closure plan is one of the three decisions covered,low,claude

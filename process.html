@@ -11,7 +11,7 @@
 :root{
   --ink:#101d26;--ink-soft:#40525e;--ink-faint:#7c8b95;
   --paper:#eceff0;--panel:#ffffff;--rule:#cdd5d8;--rail:#dde4e6;
-  --pro:#6b6250;--mb:#2c6a5c;--nu:#1c4d79;--fed:#5c3b5f;--mbm:#8a5a1c;--mbo:#1f6f8b;--mun:#7a3b3b;
+  --pro:#6b6250;--mb:#2c6a5c;--nu:#1c4d79;--fed:#5c3b5f;--mbm:#8a5a1c;--con:#9a2f5b;--mbo:#1f6f8b;--mun:#7a3b3b;
   --check:#9a7614;--trace:#b4441f;--shadow:rgba(16,29,38,.17);
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
@@ -19,11 +19,11 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --ink:#e3e9ec;--ink-soft:#a7b6bf;--ink-faint:#6d7f8a;
   --paper:#0d171e;--panel:#141f28;--rule:#2a3a45;--rail:#1e2d37;
-  --pro:#b9ad93;--mb:#6fbfa9;--nu:#74add9;--fed:#b48bb7;--mbm:#d9a865;--mbo:#6fc3dc;--mun:#d99090;--check:#d9ac3b;--trace:#e8794f;
+  --pro:#b9ad93;--mb:#6fbfa9;--nu:#74add9;--fed:#b48bb7;--mbm:#d9a865;--con:#e58fb4;--mbo:#6fc3dc;--mun:#d99090;--check:#d9ac3b;--trace:#e8794f;
   --shadow:rgba(0,0,0,.6);}}
 :root[data-theme="dark"]{--ink:#e3e9ec;--ink-soft:#a7b6bf;--ink-faint:#6d7f8a;
   --paper:#0d171e;--panel:#141f28;--rule:#2a3a45;--rail:#1e2d37;
-  --pro:#b9ad93;--mb:#6fbfa9;--nu:#74add9;--fed:#b48bb7;--mbm:#d9a865;--mbo:#6fc3dc;--mun:#d99090;--check:#d9ac3b;--trace:#e8794f;
+  --pro:#b9ad93;--mb:#6fbfa9;--nu:#74add9;--fed:#b48bb7;--mbm:#d9a865;--con:#e58fb4;--mbo:#6fc3dc;--mun:#d99090;--check:#d9ac3b;--trace:#e8794f;
   --shadow:rgba(0,0,0,.6);}
 *,*::before,*::after{box-sizing:inherit}
 html{-webkit-text-size-adjust:100%}
@@ -69,7 +69,7 @@ svg.bands{z-index:0}svg.wires{z-index:1}
 .cell{padding:9px 4px;border-left:1px dashed var(--rail);display:flex;flex-direction:column;
   align-items:center;gap:13px;min-height:24px}
 .cell.first{border-left:0}
-.lane-pro{--lc:var(--pro)}.lane-mb{--lc:var(--mb)}.lane-nu{--lc:var(--nu)}.lane-fed{--lc:var(--fed)}.lane-mbm{--lc:var(--mbm)}.lane-mbo{--lc:var(--mbo)}.lane-mun{--lc:var(--mun)}
+.lane-pro{--lc:var(--pro)}.lane-mb{--lc:var(--mb)}.lane-nu{--lc:var(--nu)}.lane-fed{--lc:var(--fed)}.lane-mbm{--lc:var(--mbm)}.lane-con{--lc:var(--con)}.lane-mbo{--lc:var(--mbo)}.lane-mun{--lc:var(--mun)}
 
 .node{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;
   display:flex;flex-direction:column;align-items:center;gap:5px;width:100%;max-width:116px}
@@ -86,7 +86,7 @@ svg.bands{z-index:0}svg.wires{z-index:1}
 body.nolabels .lbl{display:none}
 body.nolabels .cell{gap:10px}
 .node[data-r="pro"]{--rc:var(--pro)}.node[data-r="mb"]{--rc:var(--mb)}
-.node[data-r="mbm"]{--rc:var(--mbm)}.node[data-r="mbo"]{--rc:var(--mbo)}.node[data-r="mun"]{--rc:var(--mun)}
+.node[data-r="mbm"]{--rc:var(--mbm)}.node[data-r="con"]{--rc:var(--con)}.node[data-r="mbo"]{--rc:var(--mbo)}.node[data-r="mun"]{--rc:var(--mun)}
 .node[data-r="nu"]{--rc:var(--nu)}.node[data-r="fed"]{--rc:var(--fed)}
 .node.dim{opacity:.16;pointer-events:none}
 .tracing .node:not(.dim){opacity:.2}
@@ -377,7 +377,7 @@ const PH=["Before application","Entry","Scrutiny","Deliberation","Decision",TRAC
 /* the order the stages are drawn in, per project type */
 const ORDER=TRACK==="mine"?[6,7,8,0,1,2,3,4,5]:[0,1,2,3,4,5];
 const REGS=TRACK==="mine"
- ?[["mbm","Manitoba: mining law"],["mb","Manitoba: environment law"],["mbo","Manitoba: water and land"],["mun","Municipality"],["fed","Federal"]]
+ ?[["mbm","Manitoba: mining law"],["con","Crown–Indigenous consultation"],["mb","Manitoba: environment law"],["mbo","Manitoba: water and land"],["mun","Municipality"],["fed","Federal"]]
  :[["pro","Proponent"],["mb","Manitoba"],["nu","Nunavut"],["fed","Federal"]];
 
 const DEP={};
@@ -748,7 +748,7 @@ function draw(){
   b.addEventListener("click",()=>{if(k!==TRACK)location.search="?type="+k;});
   document.getElementById("tracks").appendChild(b);});
 document.getElementById("trackhint").textContent=TRACK==="mine"
-  ?`Showing the ${N.length} steps a mineral project in Manitoba can meet, from getting mineral rights to closure security. The mining-law steps were compiled in November 2026 from the Acts read through a summarising tool; all are dashed (unverified) until checked against the official text. Steps a project did not use are still shown.`
+  ?`Showing the ${N.length} steps a mineral project in Manitoba can meet, from getting mineral rights to closure security. The mining-law steps were compiled in November 2026 from the Acts read through a summarising tool; all are dashed (unverified) until checked against the official text. The consultation lane shows the Crown's process on paper, from a 2009 policy and draft procedures of about 2008; it does not show a Nation's own decisions. Steps a project did not use are still shown.`
   :`Showing the ${N.length} steps recorded for the Kivalliq Hydro-Fibre Link, a transmission line from Manitoba to Nunavut.`;
 hint.textContent=COLMODE[colMode].blurb;
 build();
