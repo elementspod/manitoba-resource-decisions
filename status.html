@@ -30,13 +30,14 @@ a{color:inherit}
   <h1>Data status</h1>
   <p>This page shows what the last build pulled from the Google Sheet. If the numbers here match the sheet, the link between the sheet and the site works.</p>
   <div id="out"><p>Loading…</p></div>
-  <p><a href="./">← Map</a> · <a href="process.html">Decision flow</a></p>
+  <p><a href="./">← Map</a> · <a href="process.html">Decision flow</a> · <a href="national.html">National layer</a></p>
 </div>
 <script>
 const out=document.getElementById("out");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const LABEL={sites:"Sites",routes:"Routes",orgs:"Organisations",instruments:"Approval steps",edges:"Arrows between steps",
-  concerns:"Concerns",admissibility:"Concern × step pairs",sources:"Sources",events:"Events",statements:"Statements"};
+  concerns:"Concerns",admissibility:"Concern × step pairs",sources:"Sources",events:"Events",statements:"Statements",
+  national_instruments:"National layer: instruments",national_edges:"National layer: links",national_sources:"National layer: sources"};
 Promise.all([
   fetch("data/data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("data/data.json not found");return r.json();}),
   fetch("data/validation.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)

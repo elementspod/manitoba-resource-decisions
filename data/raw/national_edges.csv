@@ -1,0 +1,5 @@
+from_instrument_id,to_instrument_id,certainty,label
+nat-cmif,nat-flmf,confirmed,succeeded by
+nat-mpo,nat-bca,confirmed,may lead to
+nat-sovfund,nat-ccma,unverified,relation unverified
+nat-ccma,nat-stock,unverified,speaks of building

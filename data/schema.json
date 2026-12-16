@@ -96,6 +96,41 @@
       "required": ["offpath_id","title","element","constrains","note"],
       "enums": {"element": ["scope","subdivision","agency","options","horizon","restructuring"]},
       "refs": {"instrument_id": "instruments", "constrains": "instruments"}
+    },
+    "national_instruments": {
+      "_about": "National layer (national.html): one row per federal, provincial, private or foreign instrument of critical minerals policy. lane = who decides; main_stage = the column it is drawn in (0 = whole chain, 1 mine, 2 process, 3 component, 4 assembly, 5 end use); stages_reached, values_named, chains and source_ref take several entries separated by semicolons. values_named uses E economy and jobs, C climate and environment, R reconciliation, I inclusion, S security and allies. Leave values_named empty when status is not-read. Optional tab: if it is not in the sheet, the copy in data/raw is kept.",
+      "optional": true,
+      "id": "instrument_id",
+      "columns": ["instrument_id","name","lane","main_stage","stages_reached","kind","method","who_must_commit","values_named","chains","status","decider","what","size","cases","note","source_ref"],
+      "required": ["instrument_id","name","lane","main_stage","kind","method","who_must_commit","status"],
+      "enums": {
+        "lane": ["nrcan","fin","ised","cab","sec","prov","firm","out"],
+        "main_stage": ["0","1","2","3","4","5"],
+        "kind": ["frame","intake","money","rule","sw","gate","decide","delib","buy"],
+        "method": ["none","check","crit","invest","minjudge","unknown","bargain","discret","legal"],
+        "who_must_commit": ["one","many","out"],
+        "status": ["verified","provisional","not-read"]
+      },
+      "refs": {"source_ref": "national_sources"}
+    },
+    "national_edges": {
+      "_about": "The few links drawn between national instruments. Optional tab, as above.",
+      "optional": true,
+      "id": null,
+      "columns": ["from_instrument_id","to_instrument_id","certainty","label"],
+      "required": ["from_instrument_id","to_instrument_id","certainty"],
+      "enums": {"certainty": ["confirmed","unverified"]},
+      "refs": {"from_instrument_id": "national_instruments", "to_instrument_id": "national_instruments"}
+    },
+    "national_sources": {
+      "_about": "Sources for the national layer, kept apart from the sources tab so the nightly pull of that tab does not remove them. Optional tab, as above.",
+      "optional": true,
+      "id": "source_id",
+      "columns": ["source_id","short_name","url","retrieved"],
+      "required": ["source_id","short_name"],
+      "enums": {},
+      "refs": {},
+      "dates": ["retrieved"]
     }
   },
   "bounds": {"lat": [49, 60], "lon": [-102, -89]}

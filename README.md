@@ -10,6 +10,8 @@ A third view maps the ecosystem of players involved in mineral exploration and m
 
 •Approval steps view: https://elementspod.github.io/manitoba-resource-decisions/process.html
 
+•National layer (critical minerals instruments): https://elementspod.github.io/manitoba-resource-decisions/national.html
+
 •Mining ecosystem network: https://elementspod.github.io/manitoba-resource-decisions/manitoba-mining-map/
 
 •Repository: https://github.com/elementspod/manitoba-resource-decisions
@@ -24,6 +26,7 @@ A third view maps the ecosystem of players involved in mineral exploration and m
 | --- | --- |
 | `index.html` | The provincial map |
 | `process.html` | The approval steps (decision-flow) view |
+| `national.html` | The national layer: Canada's critical minerals instruments and the values each mandate names |
 | `manitoba-mining-map/` | The mining ecosystem network visualization |
 | `README.md` | This file |
 | `status.html` | Data status page: last build, row counts, any problems |
@@ -37,6 +40,8 @@ A third view maps the ecosystem of players involved in mineral exploration and m
 The data is edited in Google Sheets, not in this repository.
 
 For the provincial map and approval steps view: Every night (and whenever the build is run by hand), a GitHub Action reads the published sheet, checks it against data/schema.json, and writes data/data.json. The pages read from that one file. If the check finds a problem, the live site is not updated, and the data status page says which tab, row and column to fix. The sheet link is kept in config/sheet-url.txt. To run a build by hand: Actions → Build and publish → Run workflow.
+
+For the national layer: the page reads the same data/data.json, from three tabs named national_instruments, national_edges and national_sources. These tabs are optional. Until they are added to the Google Sheet, the build keeps the copies in data/raw/. To edit them in the sheet, import the three CSV files as tabs with those exact names.
 
 For the mining ecosystem network: The page reads directly from a separate published Google Sheet (CSV per tab). Sheet links are kept in manitoba-mining-map/assets/config.js. Snapshots in manitoba-mining-map/data/ are used as a fallback when a link is empty or the sheet can’t be reached. The page footer reports whether the data came live from the sheet and how many data problems were found.
 
