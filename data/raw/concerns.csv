@@ -1,13 +1,21 @@
-concern_id,label,definition,kind,first_stated_by,status,source_ref
-ghg,Emissions and diesel,,,,verified,
-inuit,Inuit ownership,,,,verified,
-cari,Caribou,,,,verified,
-sov,Arctic sovereignty,,,,verified,
-rate,Cost to consumers,,,,verified,
-jobs,Employment,,,,verified,
-fin,Financing,,,,verified,
-wild,Wildlife beyond caribou,,,,candidate,
-reliab,Reliability of supply,,,,candidate,
-redund,System redundancy,,,,candidate,
-nat,Nation-building,,,,candidate,
-route,Routing and who benefits,,,,candidate,
+concern_id,label,definition,kind,first_stated_by,status,source_ref,track
+ghg,Emissions and diesel,,,,verified,,line
+inuit,Inuit ownership,,,,verified,,line
+cari,Caribou,,,,verified,,line
+sov,Arctic sovereignty,,,,verified,,line
+rate,Cost to consumers,,,,verified,,line
+jobs,Employment,,,,verified,,both
+fin,Financing,,,,verified,,line
+wild,Wildlife beyond caribou,,,,candidate,,line
+reliab,Reliability of supply,,,,candidate,,line
+redund,System redundancy,,,,candidate,,line
+nat,Nation-building,,,,candidate,,line
+route,Routing and who benefits,,,,candidate,,line
+water,Groundwater and drinking water,Whether the project puts an aquifer or a water supply at risk.,mixed,,verified,,mine
+rights,Treaty and Aboriginal rights,Effects on the exercise of rights protected by section 35.,evaluative,,verified,,mine
+local,Local say,Whether residents and the municipality can stop or shape a project near them.,evaluative,,verified,,mine
+sacred,Sacred and heritage sites,Harm to places of cultural or spiritual importance.,evaluative,,verified,,mine
+closure,Closure and who pays,"Whether the site will be cleaned up, and whether money is set aside for it.",mixed,,candidate,,mine
+cumul,Cumulative effects,"The combined effect of this project with others, past and planned.",factual,,verified,,mine
+market,Where the material goes,What the mineral will be used for and where it will be processed.,factual,,candidate,,mine
+supply,Critical mineral supply,Whether the project adds to a supply the government calls critical.,evaluative,,candidate,,mine

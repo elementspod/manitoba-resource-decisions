@@ -25,7 +25,7 @@ A third view maps the ecosystem of players involved in mineral exploration and m
 | File | What it is |
 | --- | --- |
 | `index.html` | The provincial map |
-| `process.html` | The approval steps (decision-flow) view |
+| `process.html` | The approval steps (decision-flow) view. A project-type switch shows the steps for a mineral project (the default) or for a transmission line (`process.html?type=line`) |
 | `national.html` | The national layer: Canada's critical minerals instruments and the values each mandate names |
 | `manitoba-mining-map/` | The mining ecosystem network visualization |
 | `README.md` | This file |

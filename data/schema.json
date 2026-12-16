@@ -24,10 +24,11 @@
       "refs": {}
     },
     "instruments": {
+      "_about": "Approval steps. track says which project type a step belongs to: line (transmission line), mine (mineral project) or both; empty counts as both. mine_note replaces note when the page shows mineral projects. jurisdiction is the lane: mbm = Manitoba mining law, mbo = Manitoba water and land, mun = municipality. stage 6 to 8 are the mineral-only stages (getting rights, exploration, mine development).",
       "id": "instrument_id",
-      "columns": ["instrument_id","name","jurisdiction","jurisdiction_label","legal_basis","takes_in","can_produce","decider","public_record","written_reasons","assessment_method","assessment_method_label","assessment_method_note","kind","kind_label","stage","stage_label","x","y","status","note","source_ref"],
+      "columns": ["instrument_id","name","jurisdiction","jurisdiction_label","legal_basis","takes_in","can_produce","decider","public_record","written_reasons","assessment_method","assessment_method_label","assessment_method_note","kind","kind_label","stage","stage_label","x","y","status","note","source_ref","track","mine_note"],
       "required": ["instrument_id","name","jurisdiction","x","y"],
-      "enums": {"jurisdiction": ["pro","mb","nu","fed"], "status": ["verified","provisional","candidate","disputed","no order made"]},
+      "enums": {"jurisdiction": ["pro","mb","mbm","mbo","mun","nu","fed"], "track": ["line","mine","both"], "status": ["verified","provisional","candidate","disputed","no order made"]},
       "refs": {"source_ref": "sources"}
     },
     "edges": {
@@ -39,9 +40,9 @@
     },
     "concerns": {
       "id": "concern_id",
-      "columns": ["concern_id","label","definition","kind","first_stated_by","status","source_ref"],
+      "columns": ["concern_id","label","definition","kind","first_stated_by","status","source_ref","track"],
       "required": ["concern_id","label"],
-      "enums": {"kind": ["factual","evaluative","mixed"], "status": ["verified","provisional","candidate","disputed"]},
+      "enums": {"track": ["line","mine","both"], "kind": ["factual","evaluative","mixed"], "status": ["verified","provisional","candidate","disputed"]},
       "refs": {"first_stated_by": "orgs", "source_ref": "sources"}
     },
     "admissibility": {

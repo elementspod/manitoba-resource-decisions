@@ -18,13 +18,13 @@
    "tab": "instruments",
    "row": null,
    "column": "source_ref",
-   "problem": "24 of 26 rows have no source yet"
+   "problem": "27 of 42 rows have no source yet"
   },
   {
    "tab": "concerns",
    "row": null,
    "column": "source_ref",
-   "problem": "12 of 12 rows have no source yet"
+   "problem": "20 of 20 rows have no source yet"
   }
  ]
 }

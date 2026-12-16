@@ -29,3 +29,11 @@ fed-desig,fed-cer,conditional,,
 mb-lic,mb-noa,conditional,,candidate
 mb-lic,mb-appeal,conditional,,candidate
 fed-ia,mb-lic,conditional,,candidate
+mb-mel,mb-claim,conditional,MMA s.55: a licence may be converted to claims,candidate
+mb-claim,mb-wp,conditional,Work beyond hand tools on Crown land needs a permit,candidate
+mb-claim,mb-bore,conditional,MMA s.96: drilling needs a licence,candidate
+mb-claim,mb-aep,conditional,MMA s.74(2): advanced exploration on a claim,candidate
+mb-claim,mb-mlease,always,MMA s.104: a lease is applied for by the holder of a recorded claim,candidate
+mb-mlease,mb-111,always,"MMA ss.102(1), 111: production needs the lease and the filings",candidate
+mb-qperm,mb-qlease,conditional,MMA s.139(3): conversion of a renewable permit,candidate
+mb-intent,mb-eap,conditional,"Intent to Apply Guide: 'should', not required",candidate

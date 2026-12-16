@@ -106,3 +106,65 @@ jobs,nu-iol,yes,,,
 route,nu-iol,yes,,,
 wild,fed-fish,yes,,,
 wild,fed-mbca,yes,,,
+water,mb-bore,yes,MMA s.96(1): conditions to protect aquifers,low,claude
+water,mb-water,yes,"Water Rights Act ss.9, 9.1(2)",low,claude
+water,mb-gww,yes,Well standards; basis unread,low,claude
+water,mb-eap,yes,Proposal must describe effects,low,claude
+water,mb-reg,yes,No content filter on comments,low,claude
+water,mb-tac,yes,Groundwater section comments in file 6275,low,claude
+water,mb-cec,yes,Central to the 2023 Sio Silica hearing,low,claude
+water,mb-lic,yes,The 2024 refusal turned on it,low,claude
+water,mb-noa,yes,Significance of changed effects,low,claude
+water,mb-appeal,yes,,low,claude
+water,fed-ia,yes,,low,claude
+water,mb-claim,no,No merits test in the Act,low,claude
+water,mb-mlease,no,Minister 'shall' issue,low,claude
+water,mb-111,unclear,No approval criteria,low,claude
+rights,mb-crown,yes,Section 35,low,claude
+rights,mb-mel,yes,Draft procedures: notice letter,low,claude
+rights,mb-wp,yes,Consultation is a step in the permit,low,claude
+rights,mb-aep,yes,Draft procedures: up to three months of consultation,low,claude
+rights,mb-intent,yes,Preliminary view on rights,low,claude
+rights,mb-eap,yes,Report guidelines ask for effects on Indigenous communities,low,claude
+rights,mb-reg,yes,,low,claude
+rights,mb-cec,yes,The Métis Federation intervened on Sio Silica,low,claude
+rights,mb-lic,yes,s.12.0.1: may take consultation into account,low,claude
+rights,fed-ia,yes,,low,claude
+rights,mb-claim,no,Maps sent after the fact; no consultation,low,claude
+rights,mb-mlease,unclear,Draft procedures list it; the Act says 'shall',low,claude
+rights,mb-111,unclear,Draft procedures list the closure plan,low,claude
+rights,mb-withdraw,unclear,No criteria,low,claude
+local,mb-muni,yes,Council decides,low,claude
+local,mb-reg,yes,,low,claude
+local,mb-cec,yes,Hearings held in the affected towns,low,claude
+local,mb-qperm,yes,MMA s.137: public interest or harm to third parties,low,claude
+local,mb-board,yes,Surface owners: access and compensation,low,claude
+local,mb-lic,unclear,No stated weight for local opposition,low,claude
+local,mb-water,unclear,Hearing only if the minister directs notice,low,claude
+local,mb-claim,no,,low,claude
+sacred,mb-wp,yes,Heritage screening in the application,low,claude
+sacred,mb-tac,yes,Historic Resources Branch comments,low,claude
+sacred,mb-eap,yes,,low,claude
+sacred,mb-reg,yes,,low,claude
+sacred,mb-cec,yes,,low,claude
+sacred,mb-crown,yes,,low,claude
+sacred,mb-claim,no,,low,claude
+closure,mb-aep,yes,Mine Closure Regulation,low,claude
+closure,mb-111,yes,Mine Closure Regulation,low,claude
+closure,mb-qlease,yes,MMA s.128(3),low,claude
+closure,mb-tac,yes,Mines Branch comments,low,claude
+closure,mb-eap,yes,,low,claude
+closure,mb-lic,unclear,,low,claude
+cumul,fed-ia,yes,Not checked against the Act for this page,low,claude
+cumul,mb-eap,no,Report guidelines do not mention cumulative effects,low,claude
+cumul,mb-cec,unclear,The Commission said Class 2 does not require it,low,claude
+cumul,mb-lic,unclear,,low,claude
+market,mb-111,yes,MMA s.111: plans include proposed processing in Manitoba,low,claude
+market,mb-tac,yes,Mines Branch commented on reserves and mine life in file 6275,low,claude
+market,mb-mlease,unclear,Intent to produce,low,claude
+market,mb-cec,unclear,Left unresolved in the Sio Silica hearing record,low,claude
+market,mb-eap,unclear,,low,claude
+supply,mb-fast,yes,The stated purpose of the announcement,low,claude
+supply,mb-lic,unclear,,low,claude
+jobs,mb-fast,yes,Framed in economic terms,low,claude
+jobs,mb-111,unclear,,low,claude
